@@ -1,0 +1,8 @@
+ 
+ div{
+    width: fit-content;
+    padding: 15px;
+    bottom: 3px solid #000000;
+    border-radius: 10px;
+    margin: 10px 0;
+ }
